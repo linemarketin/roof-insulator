@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عازل أسطح - عزل مائي وحرارى للأسطح في الكويت | 66681105</title>
+    <meta name="description" content="فني عزل أسطح محترف في الكويت، عزل مائي وحرارى للأسطح بجودة عالية وضمان طويل الأمد. اتصل الآن 66681105">
+    <meta name="keywords" content="عازل أسطح, عزل مائي, عزل حراري, عزل أسطح الكويت, عزل فوم, عزل مائي للأسطح, علاج تسربات, عزل حمامات, عزل خزانات">
+    
+    <!-- Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #0277BD;
+            --secondary-color: #01579B;
+            --accent-color: #4FC3F7;
+            --light-color: #B3E5FC;
+            --dark-color: #0288D1;
+        }
+        * {
+            margin: 0; padding: 0; box-sizing: border-box;
+            font-family: 'Tajawal', sans-serif;
+        }
+        body {
+            background-color: #E1F5FE;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        .header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        .phone-btn {
+            background-color: white;
+            color: var(--primary-color);
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 0.5rem;
+            transition: all 0.3s;
+        }
+        .phone-btn:hover {
+            background-color: var(--accent-color);
+            color: white;
+            transform: translateY(-3px);
+        }
+        
+        /* Hero */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 5rem 1rem;
+        }
+        .hero h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+        .guarantee-badge {
+            background-color: #FFC107;
+            color: #000;
+            padding: 0.7rem 1.5rem;
+            border-radius: 50px;
+            display: inline-block;
+            font-weight: bold;
+            margin-top: 1rem;
+            animation: pulse 2s infinite;
+            font-size: 1.1rem;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        /* Services */
+        .services {
+            padding: 4rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title {
+            text-align: center;
+            color: var(--dark-color);
+            margin-bottom: 3rem;
+            font-size: 2rem;
+            position: relative;
+        }
+        .section-title:after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--accent-color);
+            margin: 0.5rem auto 0;
+            border-radius: 2px;
+        }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        .service-img {
+            height: 220px;
+            overflow: hidden;
+        }
+        .service-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .service-card:hover .service-img img {
+            transform: scale(1.1);
+        }
+        .service-content {
+            padding: 1.8rem;
+            text-align: center;
+        }
+        .service-content h3 {
+            color: var(--dark-color);
+            margin-bottom: 0.8rem;
+            font-size: 1.4rem;
+        }
+        .service-content p {
+            color: #666;
+            line-height: 1.7;
+        }
+        
+        /* Why Us */
+        .why-us {
+            background: linear-gradient(to bottom, var(--light-color), #fff);
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .feature {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            text-align: center;
+        }
+        .feature:hover {
+            transform: translateY(-5px);
+        }
+        .feature i {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1.2rem;
+        }
+        .feature h3 {
+            color: var(--dark-color);
+            margin-bottom: 0.8rem;
+        }
+        
+        /* Process */
+        .process {
+            padding: 4rem 1rem;
+            background: white;
+        }
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .step {
+            text-align: center;
+            padding: 2rem;
+        }
+        .step-number {
+            background: var(--primary-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 0 auto 1rem;
+        }
+        .step h3 {
+            color: var(--dark-color);
+            margin-bottom: 1rem;
+        }
+        
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, var(--secondary-color), var(--dark-color));
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+        .footer h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+        .footer p {
+            margin-bottom: 0.5rem;
+            opacity: 0.9;
+        }
+        .footer-phone {
+            font-weight: bold;
+            font-size: 1.4rem;
+            margin: 1.5rem 0;
+        }
+        .footer-phone a {
+            color: white;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        /* Floating Buttons */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            left: 2rem;
+            background-color: #25D366;
+            color: white;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s;
+            z-index: 100;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            background-color: #128C7E;
+        }
+        
+        .call-float {
+            position: fixed;
+            bottom: 8rem;
+            left: 2rem;
+            background: linear-gradient(135deg, var(--accent-color), var(--primary-color));
+            color: white;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 6px 20px rgba(2, 119, 189, 0.4);
+            transition: all 0.3s;
+            z-index: 100;
+        }
+        .call-float:hover {
+            transform: scale(1.1);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 3rem 1rem;
+            }
+            .hero h2 {
+                font-size: 1.7rem;
+            }
+            .section-title {
+                font-size: 1.7rem;
+            }
+            .whatsapp-float, .call-float {
+                width: 55px;
+                height: 55px;
+                font-size: 1.5rem;
+                bottom: 1.5rem;
+                left: 1.5rem;
+            }
+            .call-float {
+                bottom: 7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <h1>عازل أسطح محترف - الكويت</h1>
+        <a href="tel:66681105" class="phone-btn">
+            <i class="fas fa-phone"></i> 66681105
+        </a>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>خدمات عزل الأسطح المائي والحراري</h2>
+        <p>نقدم حلولاً متكاملة لعزل الأسطح بمواد عالية الجودة وضمان طويل الأمد</p>
+        <div class="guarantee-badge">ضمان يصل إلى 10 سنوات</div>
+    </section>
+    
+    <!-- Services Section -->
+    <section class="services">
+        <h2 class="section-title">خدماتنا</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="عزل مائي للأسطح">
+                </div>
+                <div class="service-content">
+                    <h3>عزل مائي للأسطح</h3>
+                    <p>عزل الأسطح ضد تسربات المياه باستخدام أفضل المواد العازلة</p>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="عزل حراري للأسطح">
+                </div>
+                <div class="service-content">
+                    <h3>عزل حراري للأسطح</h3>
+                    <p>عزل الأسطح ضد الحرارة باستخدام مواد عازلة متطورة</p>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="عزل الفوم">
+                </div>
+                <div class="service-content">
+                    <h3>عزل الفوم</h3>
+                    <p>عزل الأسطح باستخدام رش الفوم العازل للماء والحرارة</p>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="عزل خزانات">
+                </div>
+                <div class="service-content">
+                    <h3>عزل خزانات</h3>
+                    <p>عزل خزانات المياه العلوية والأرضية ضد التسربات</p>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="عزل حمامات">
+                </div>
+                <div class="service-content">
+                    <h3>عزل حمامات</h3>
+                    <p>عزل أرضيات وجدران الحمامات لمنع تسرب المياه</p>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1615876234886-fd9a39fda97f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="علاج تسربات">
+                </div>
+                <div class="service-content">
+                    <h3>علاج تسربات</h3>
+                    <p>كشف وعلاج تسربات المياه في الأسطح والجدران</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Why Us Section -->
+    <section class="why-us">
+        <h2 class="section-title">لماذا تختارنا؟</h2>
+        <div class="features">
+            <div class="feature">
+                <i class="fas fa-shield-alt"></i>
+                <h3>مواد عالية الجودة</h3>
+                <p>نستخدم أفضل مواد العزل المائي والحراري المعتمدة</p>
+            </div>
+            
+            <div class="feature">
+                <i class="fas fa-user-tie"></i>
+                <h3>فنيون متخصصون</h3>
+                <p>فريق عمل محترف ومدرب على أحدث تقنيات العزل</p>
+            </div>
+            
+            <div class="feature">
+                <i class="fas fa-medal"></i>
+                <h3>ضمان طويل الأمد</h3>
+                <p>نقدم ضمانًا يصل إلى 10 سنوات على أعمال العزل</p>
+            </div>
+            
+            <div class="feature">
+                <i class="fas fa-tags"></i>
+                <h3>أسعار تنافسية</h3>
+                <p>أسعارنا مناسبة مع الحفاظ على أعلى معايير الجودة</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Process Section -->
+    <section class="process">
+        <h2 class="section-title">كيفية تنفيذ العزل</h2>
+        <div class="process-steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>فحص السطح</h3>
+                <p>فحص دقيق للسطح وتحديد مناطق التسرب</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>تنظيف السطح</h3>
+                <p>تنظيف السurface جيدًا وإزالة جميع العوائق</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>معالجة الشقوق</h3>
+                <p>سد الشقوق والفجوات باستخدام مواد خاصة</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>تنفيذ العزل</h3>
+                <p>تطبيق مواد العزل وفقًا لأعلى المعايير</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <h3>عازل أسطح محترف - الكويت</h3>
+        <div class="footer-phone">
+            <a href="tel:66681105">
+                <i class="fas fa-phone"></i> 66681105
+            </a>
+        </div>
+        <p>خدمات عزل الأسطح المائي والحراري بجودة عالية وضمان طويل</p>
+        <p>متاحون على مدار الساعة لخدمتكم</p>
+    </footer>
+    
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/96566681105" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- Call Float Button -->
+    <a href="tel:66681105" class="call-float">
+        <i class="fas fa-phone"></i>
+    </a>
+    
+    <script>
+        // Set current year in footer
+        document.addEventListener('DOMContentLoaded', function() {
+            const year = new Date().getFullYear();
+            const yearElement = document.createElement('p');
+            yearElement.textContent = `© ${year} جميع الحقوق محفوظة`;
+            document.querySelector('.footer').appendChild(yearElement);
+        });
+    </script>
+</body>
+</html>
